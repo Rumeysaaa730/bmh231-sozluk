@@ -53,7 +53,7 @@
     "ingilizce": "Semantic HTML",
     "hafta": 5,
     "tanim": "HTML etiketlerini ne işe yaradıklarına uygun şekilde kullanmaktır.",
-    "ornek": "Başlık için header, menü için nav kullanmak."
+    "ornek": "Sayfanın üst kısmı için header, menü için nav kullanmak."
   },
   {
     "id": 8,
