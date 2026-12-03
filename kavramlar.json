@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "İnternet sitelerinin isimlerini IP adreslerine çeviren sistemdir.",
+    "ornek": "Google'a girdiğimizde DNS'in site adresini IP adresine çevirmesi."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucu arasında bilgi alışverişi yapılmasını sağlayan protokoldür.",
+    "ornek": "Bir web sitesine girdiğimizde tarayıcının sunucuya istek göndermesi."
+  },
+  {
+    "id": 3,
+    "terim": "Durum kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Yapılan isteğin başarılı olup olmadığını gösteren sayısal koddur.",
+    "ornek": "200 başarılı, 404 sayfa bulunamadı anlamına gelir."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Kodlarda yapılan değişiklikleri takip etmek için kullanılan bir sistemdir.",
+    "ornek": "Projede yaptığım değişiklikleri Git ile takip edebilirim."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Git üzerinde yaptığımız değişiklikleri bir açıklama mesajıyla birlikte kaydetmemizi sağlar.",
+    "ornek": "Projeye yeni bir sayfa ekledikten sonra git commit -m \"Sayfa eklendi\" komutuyla kaydetmek."
+  },
+  {
+    "id": 6,
+    "terim": "npm",
+    "ingilizce": "Node Package Manager",
+    "hafta": 4,
+    "tanim": "Projelerde ihtiyaç duyulan paketleri yüklemek ve yönetmek için kullanılır.",
+    "ornek": "npm install komutuyla projeye paket yüklemek."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "HTML etiketlerini ne işe yaradıklarına uygun şekilde kullanmaktır.",
+    "ornek": "Başlık için header, menü için nav kullanmak."
+  },
+  {
+    "id": 8,
+    "terim": "CSS seçici",
+    "ingilizce": "CSS Selector",
+    "hafta": 5,
+    "tanim": "HTML içindeki istediğimiz elemanı seçip tasarımını değiştirmemizi sağlar.",
+    "ornek": "p seçicisi ile paragraf yazılarının rengini değiştirmek."
+  },
+  {
+    "id": 9,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "HTML sayfasındaki elemanlara JavaScript ile ulaşmamızı ve onları değiştirmemizi sağlar.",
+    "ornek": "Bir butona basınca sayfadaki başlığın değişmesi."
+  },
+  {
+    "id": 10,
+    "terim": "Olay",
+    "ingilizce": "Event",
+    "hafta": 6,
+    "tanim": "Kullanıcının yaptığı veya tarayıcıda gerçekleşen işlemlerdir. JavaScript bu olayları algılayıp ona göre işlem yapabilir.",
+    "ornek": "Bir butona tıklanınca işlem yapılması veya sayfa tamamen yüklendiğinde DOMContentLoaded olayının gerçekleşmesi."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri düzenli bir şekilde saklamak ve göndermek için kullanılan veri biçimidir.",
+    "ornek": "{\"ad\":\"Ali\", \"yas\":20}"
+  },
+  {
+    "id": 12,
+    "terim": "fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript ile sunucudan veri almak veya sunucuya veri göndermek için kullanılır.",
+    "ornek": "Bir web sitesinden ders listesini çekmek."
+  },
+  {
+    "id": 13,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Bir işlemin sonucunu temsil eder. İşlem devam ediyor, başarılı oldu veya başarısız oldu durumlarından birinde olabilir.",
+    "ornek": "Sunucudan veri isterken işlemin bitmesini beklemek. Veri gelirse başarılı, hata oluşursa başarısız olur."
+  },
+  {
+    "id": 14,
+    "terim": "Framework",
+    "ingilizce": "Frontend Framework",
+    "hafta": 9,
+    "tanim": "Web uygulaması yaparken işimizi kolaylaştıran hazır bir yapıdır.",
+    "ornek": "Angular kullanarak web sitesi geliştirmek."
+  },
+  {
+    "id": 15,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Bir web sayfasında kullanılan ve tekrar kullanılabilen parçalardır.",
+    "ornek": "Bir sayfada farklı yerlerde kullanabildiğimiz buton."
+  }
+]
