@@ -5,7 +5,7 @@
     "ingilizce": "Domain Name System",
     "hafta": 3,
     "tanim": "İnternet sitelerinin isimlerini IP adreslerine çeviren sistemdir.",
-    "ornek": "Google'a girdiğimizde DNS'in site adresini IP adresine çevirmesi."
+    "ornek": "Terminalde nslookup bozok.edu.tr komutunu çalıştırdığımda DNS, bozok.edu.tr adını 194.27.210.19 IP adresine çevirdi."
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "ingilizce": "Hypertext Transfer Protocol",
     "hafta": 3,
     "tanim": "Tarayıcı ile sunucu arasında bilgi alışverişi yapılmasını sağlayan protokoldür.",
-    "ornek": "Bir web sitesine girdiğimizde tarayıcının sunucuya istek göndermesi."
+    "ornek": "Siteme girdiğimde F12 Network sekmesinde tarayıcının önce index.html'i GET yöntemiyle istediğini, HTML'in 7. satırındaki bağlantı yüzünden stil.css'i de istediğini ve ikisine de 200 durum koduyla cevap geldiğini gördüm."
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "ingilizce": "HTTP Status Code",
     "hafta": 3,
     "tanim": "Yapılan isteğin başarılı olup olmadığını gösteren sayısal koddur.",
-    "ornek": "200 başarılı, 404 sayfa bulunamadı anlamına gelir."
+    "ornek": "Tarayıcıda F12 ile Network sekmesini açıp sayfayı yenilediğimde index.html isteğinin yanında 200 yazar. Sunucuda olmayan bir dosya istenirse 404 (sayfa bulunamadı) döner."
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "ingilizce": "Git",
     "hafta": 4,
     "tanim": "Kodlarda yapılan değişiklikleri takip etmek için kullanılan bir sistemdir.",
-    "ornek": "Projede yaptığım değişiklikleri Git ile takip edebilirim."
+    "ornek": "Bu ödevde index.html dosyasını yazdıktan sonra terminalde git add, git commit ve git push komutlarıyla GitHub'a gönderdim. Yaptığım değişiklik depodaki geçmişte tarihiyle görünüyor."
   },
   {
     "id": 5,
@@ -37,7 +37,7 @@
     "ingilizce": "Commit",
     "hafta": 4,
     "tanim": "Git üzerinde yaptığımız değişiklikleri bir açıklama mesajıyla birlikte kaydetmemizi sağlar.",
-    "ornek": "Projeye yeni bir sayfa ekledikten sonra git commit -m \"Sayfa eklendi\" komutuyla kaydetmek."
+    "ornek": "Terminale git commit -m \"Sayfa iskeleti eklendi: header, arac cubugu, footer\" yazdığımda değişikliğim bu mesajla kaydedildi ve ekranda main dalında 1 dosyanın değiştiği görüldü."
   },
   {
     "id": 6,
@@ -45,7 +45,7 @@
     "ingilizce": "Node Package Manager",
     "hafta": 4,
     "tanim": "Projelerde ihtiyaç duyulan paketleri yüklemek ve yönetmek için kullanılır.",
-    "ornek": "npm install komutuyla projeye paket yüklemek."
+    "ornek": "Bir JavaScript projesinde terminale npm install express yazınca Express framework'ü indirilip projedeki node_modules klasörüne konur ve package.json dosyasına bağımlılık olarak yazılır."
   },
   {
     "id": 7,
@@ -53,7 +53,7 @@
     "ingilizce": "Semantic HTML",
     "hafta": 5,
     "tanim": "HTML etiketlerini ne işe yaradıklarına uygun şekilde kullanmaktır.",
-    "ornek": "Sayfanın üst kısmı için header, menü için nav kullanmak."
+    "ornek": "Bu sayfada sitenin başlığını header, kartların bulunduğu bölümü main, alt bilgiyi footer içine yazdım. Hepsini div yapsaydım tarayıcı hangi kutunun ne olduğunu anlayamazdı."
   },
   {
     "id": 8,
@@ -61,7 +61,7 @@
     "ingilizce": "CSS Selector",
     "hafta": 5,
     "tanim": "HTML içindeki istediğimiz elemanı seçip tasarımını değiştirmemizi sağlar.",
-    "ornek": "p seçicisi ile paragraf yazılarının rengini değiştirmek."
+    "ornek": "Bu sayfanın stil.css dosyasında .etiket seçicisini yazarak her kartın hafta etiketinin rengini ve arka planını tek seferde değiştirdim."
   },
   {
     "id": 9,
@@ -69,7 +69,7 @@
     "ingilizce": "Document Object Model",
     "hafta": 6,
     "tanim": "HTML sayfasındaki elemanlara JavaScript ile ulaşmamızı ve onları değiştirmemizi sağlar.",
-    "ornek": "Bir butona basınca sayfadaki başlığın değişmesi."
+    "ornek": "Sayfamda F12 Console'a document.querySelector('h1').textContent = 'Merhaba DOM' yazdığımda JavaScript sayfadaki h1 başlığına ulaşıp metnini değiştirdi."
   },
   {
     "id": 10,
@@ -77,7 +77,7 @@
     "ingilizce": "Event",
     "hafta": 6,
     "tanim": "Kullanıcının yaptığı veya tarayıcıda gerçekleşen işlemlerdir. JavaScript bu olayları algılayıp ona göre işlem yapabilir.",
-    "ornek": "Bir butona tıklanınca işlem yapılması veya sayfa tamamen yüklendiğinde DOMContentLoaded olayının gerçekleşmesi."
+    "ornek": "Console'a document.addEventListener('click', () => console.log('Tıklandı')) yazdıktan sonra sayfaya her tıkladığımda konsolda Tıklandı yazısı çıktı, yani tarayıcı tıklama olayını yakalayıp koduma haber verdi."
   },
   {
     "id": 11,
@@ -85,7 +85,7 @@
     "ingilizce": "JavaScript Object Notation",
     "hafta": 7,
     "tanim": "Verileri düzenli bir şekilde saklamak ve göndermek için kullanılan veri biçimidir.",
-    "ornek": "{\"ad\":\"Ali\", \"yas\":20}"
+    "ornek": "Projemdeki kavramlar.json dosyasında her kavram id, terim, ingilizce, hafta, tanim ve ornek alanlarıyla tutuluyor, yani veriler JSON biçiminde saklanıyor."
   },
   {
     "id": 12,
@@ -93,7 +93,7 @@
     "ingilizce": "Fetch API",
     "hafta": 7,
     "tanim": "JavaScript ile sunucudan veri almak veya sunucuya veri göndermek için kullanılır.",
-    "ornek": "Bir web sitesinden ders listesini çekmek."
+    "ornek": "Console'a fetch('/index.html').then(r => console.log(r.status)) yazdığımda JavaScript sunucudan kendi index.html dosyamı istedi ve konsolda cevabın durum kodu olan 200 göründü."
   },
   {
     "id": 13,
@@ -101,7 +101,7 @@
     "ingilizce": "Promise",
     "hafta": 7,
     "tanim": "Bir işlemin sonucunu temsil eder. İşlem devam ediyor, başarılı oldu veya başarısız oldu durumlarından birinde olabilir.",
-    "ornek": "Sunucudan veri isterken işlemin bitmesini beklemek. Veri gelirse başarılı, hata oluşursa başarısız olur."
+    "ornek": "Console'a fetch('/index.html') yazdığımda sonuç hemen gelmediği için önce Promise {<pending>} göründü. Aynı komuta .then(r => console.log(r.status)) ekleyince cevap gelir gelmez konsola 200 yazıldı, yani Promise başarıyla tamamlandı."
   },
   {
     "id": 14,
@@ -109,7 +109,7 @@
     "ingilizce": "Frontend Framework",
     "hafta": 9,
     "tanim": "Web uygulaması yaparken işimizi kolaylaştıran hazır bir yapıdır.",
-    "ornek": "Angular kullanarak web sitesi geliştirmek."
+    "ornek": "React yalnızca arayüz kütüphanesi olduğu için sayfa yönlendirmesi gibi parçalar React Router gibi ayrı paketlerle eklenir, Angular ise yönlendirme ve form denetimi gibi parçaları kendi içinde hazır getirir."
   },
   {
     "id": 15,
@@ -117,6 +117,86 @@
     "ingilizce": "Component",
     "hafta": 9,
     "tanim": "Bir web sayfasında kullanılan ve tekrar kullanılabilen parçalardır.",
-    "ornek": "Bir sayfada farklı yerlerde kullanabildiğimiz buton."
+    "ornek": "Sözlük sayfamda 6 kartın hepsi aynı article class='kart' kalıbıyla yazıldı: başlık, hafta etiketi, tanım ve örnek paragrafı. Bu tekrar kullanılan kalıp, bir bileşenin HTML karşılığı gibi çalışıyor."
+  },
+  {
+    "id": 16,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın içeriğinin tarayıcıda JavaScript ile oluşturulmasıdır. Sunucu neredeyse boş bir HTML gönderir.",
+    "ornek": "Vite ile kurulan bir React uygulamasında HTML'de yalnızca <div id='root'></div> bulunur, içeriği JS doldurur."
+  },
+  {
+    "id": 17,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın her istekte sunucuda hazır HTML olarak üretilip tarayıcıya gönderilmesidir.",
+    "ornek": "bozok.edu.tr'de view-source ile sayfa kaynağını açıp 'Milli Teknoloji Atölyesi' duyurusunu aradığımda 1003. satırda bir h3 içindeki bağlantıda buldum, yani HTML sunucuda hazır üretilmiş."
+  },
+  {
+    "id": 18,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların yayına alınırken (build sırasında) bir kez üretilip hazır HTML dosyası olarak sunulmasıdır.",
+    "ornek": "Astro ile yazılmış bir blogda 'npm run build' komutu dist/ klasörüne .html dosyaları üretir."
+  },
+  {
+    "id": 19,
+    "terim": "Hydration",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucudan gelen hazır HTML'e tarayıcıda JavaScript'in bağlanıp sayfayı etkileşimli hale getirmesidir.",
+    "ornek": "React'te hydrateRoot() ile, sunucudan gelen butonun tıklama olayı çalışır hale gelir."
+  },
+  {
+    "id": 20,
+    "terim": "Meta-framework",
+    "ingilizce": "Meta-framework",
+    "hafta": 10,
+    "tanim": "Bir framework'ün üzerine kurulan, routing, SSR/SSG ve build gibi özellikleri hazır sunan üst çatıdır.",
+    "ornek": "Next.js'te app/hakkinda/page dosyası oluşturulunca /hakkinda adresi açılır, ayrıca yönlendirme kodu yazmaya gerek kalmaz."
+  },
+  {
+    "id": 21,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Kullanıcının görmediği sunucu tarafıdır. Veritabanı, iş mantığı, kimlik doğrulama ve API işlerini yürütür.",
+    "ornek": "ASP.NET Core ile yazılmış, GET /api/users/5 isteğine JSON döndüren sunucu."
+  },
+  {
+    "id": 22,
+    "terim": "Yönlendirme",
+    "ingilizce": "Routing",
+    "hafta": 11,
+    "tanim": "Gelen URL ve HTTP metoduna göre hangi kodun çalışacağını belirleyen kuraldır.",
+    "ornek": "Express'te app.get('/users/:id', ...) tanımı, /users/5 adresine gelen isteği karşılar."
+  },
+  {
+    "id": 23,
+    "terim": "Ara katman",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "İstek ile cevap arasında sırayla çalışan ve her istekte kontrol veya işlem yapan yazılım katmanıdır.",
+    "ornek": "Express'te app.use(express.json()) gelen JSON verisini okur. Bir auth middleware'i token yoksa isteği 401 ile reddeder."
+  },
+  {
+    "id": 24,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanı tablolarını programdaki sınıflara bağlayarak SQL yazmadan nesnelerle çalışmayı sağlayan araçtır.",
+    "ornek": "Entity Framework Core'da db.Users.Where(u => u.Age > 18).ToList() komutu, yaşı 18'den büyük kullanıcıları getiren bir SQL sorgusuna çevrilir."
+  },
+  {
+    "id": 25,
+    "terim": "MVC",
+    "ingilizce": "Model-View-Controller",
+    "hafta": 11,
+    "tanim": "Uygulamayı veri (Model), arayüz (View) ve bunları bağlayan istek yöneticisi (Controller) olarak üçe ayıran mimari desendir.",
+    "ornek": "ASP.NET Core MVC'de UsersController, User modelini alıp Views/Users/Index.cshtml sayfasına gönderir."
   }
 ]
