@@ -2,6 +2,7 @@ let kavramlar = [];
 
 const bilgi = document.getElementById("bilgi");
 const kartlarKutusu = document.getElementById("kartlar");
+const aramaKutusu = document.getElementById("arama");
 
 function kartlariCiz(liste) {
   kartlarKutusu.textContent = "";
@@ -34,8 +35,26 @@ function kartlariCiz(liste) {
     kartlarKutusu.appendChild(kart);
   }
 
-  bilgi.textContent = liste.length + " kavram gösteriliyor";
+  if (liste.length === 0) {
+    bilgi.textContent = "Aramanıza uygun kavram yok.";
+  } else {
+    bilgi.textContent = liste.length + " kavram gösteriliyor";
+  }
 }
+
+function listeyiGuncelle() {
+  const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
+
+  const sonuc = kavramlar.filter(function (kavram) {
+    const terim = kavram.terim.toLocaleLowerCase("tr");
+    const tanim = kavram.tanim.toLocaleLowerCase("tr");
+    return terim.includes(aranan) || tanim.includes(aranan);
+  });
+
+  kartlariCiz(sonuc);
+}
+
+aramaKutusu.addEventListener("input", listeyiGuncelle);
 
 async function kavramlariYukle() {
   try {
