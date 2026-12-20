@@ -125,7 +125,7 @@
     "ingilizce": "Client-Side Rendering",
     "hafta": 10,
     "tanim": "Sayfanın içeriğinin tarayıcıda JavaScript ile oluşturulmasıdır. Sunucu neredeyse boş bir HTML gönderir.",
-    "ornek": "Kendi sitemi Ctrl+U ile açtığımda 39. satırda boş bir <div id=\"kartlar\"></div> var ve hiç article yok; F12 Elements sekmesinde ise bu div'in içinde 30 article görünüyor. Yani kartları sunucu değil, tarayıcıda betik.js kavramlar.json'dan oluşturuyor."
+    "ornek": "Kendi sitemi Ctrl+U ile açtığımda 40. satırda boş bir <div id=\"kartlar\"></div> var ve hiç article yok; F12 Elements sekmesinde ise bu div'in içinde 30 article görünüyor. Yani kartları sunucu değil, tarayıcıda betik.js kavramlar.json'dan oluşturuyor."
   },
   {
     "id": 17,
