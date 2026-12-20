@@ -77,8 +77,27 @@ button:hover {
   padding: 8px;
   border-radius: 6px;
 }
+
 button.secili {
   background: #14532d;
   box-shadow: 0 0 0 3px #86efac;
   font-weight: bold;
+}
+
+body.koyu {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+body.koyu .kart {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+body.koyu .ingilizce {
+  color: #cbd5e1;
+}
+
+body.koyu .ornek {
+  background: #0b1220;
 }

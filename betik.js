@@ -5,6 +5,7 @@ const bilgi = document.getElementById("bilgi");
 const kartlarKutusu = document.getElementById("kartlar");
 const aramaKutusu = document.getElementById("arama");
 const haftaDugmeleri = document.querySelectorAll(".haftalar button");
+const temaDugmesi = document.getElementById("temaDugmesi");
 
 function kartlariCiz(liste) {
   kartlarKutusu.textContent = "";
@@ -70,6 +71,15 @@ for (const dugme of haftaDugmeleri) {
     listeyiGuncelle();
   });
 }
+
+temaDugmesi.addEventListener("click", function () {
+  document.body.classList.toggle("koyu");
+  if (document.body.classList.contains("koyu")) {
+    temaDugmesi.textContent = "Açık tema";
+  } else {
+    temaDugmesi.textContent = "Koyu tema";
+  }
+});
 
 async function kavramlariYukle() {
   try {
