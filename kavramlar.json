@@ -13,7 +13,7 @@
     "ingilizce": "Hypertext Transfer Protocol",
     "hafta": 3,
     "tanim": "Tarayıcı ile sunucu arasında bilgi alışverişi yapılmasını sağlayan protokoldür.",
-    "ornek": "Siteme girdiğimde F12 Network sekmesinde tarayıcının önce index.html'i GET yöntemiyle istediğini, HTML'in 7. satırındaki bağlantı yüzünden stil.css'i de istediğini ve ikisine de 200 durum koduyla cevap geldiğini gördüm."
+    "ornek": "Siteme girdiğimde F12 Network sekmesinde tarayıcının önce index.html'i GET yöntemiyle istediğini, HTML'in 9. satırındaki bağlantı yüzünden stil.css'i de istediğini ve ikisine de 200 durum koduyla cevap geldiğini gördüm."
   },
   {
     "id": 3,
@@ -45,7 +45,7 @@
     "ingilizce": "Node Package Manager",
     "hafta": 4,
     "tanim": "Projelerde ihtiyaç duyulan paketleri yüklemek ve yönetmek için kullanılır.",
-    "ornek": "Bir JavaScript projesinde terminale npm install express yazınca Express framework'ü indirilip projedeki node_modules klasörüne konur ve package.json dosyasına bağımlılık olarak yazılır."
+    "ornek": "Ödev 1'de terminale npm install dayjs yazdığımda paket node_modules klasörüne indi ve package.json dosyama \"dayjs\": \"^1.11.23\" satırı bağımlılık olarak eklendi; package-lock.json'da da tam sürüm 1.11.23 olarak kaydedildi."
   },
   {
     "id": 7,
@@ -109,7 +109,7 @@
     "ingilizce": "Frontend Framework",
     "hafta": 9,
     "tanim": "Web uygulaması yaparken işimizi kolaylaştıran hazır bir yapıdır.",
-    "ornek": "React yalnızca arayüz kütüphanesi olduğu için sayfa yönlendirmesi gibi parçalar React Router gibi ayrı paketlerle eklenir, Angular ise yönlendirme ve form denetimi gibi parçaları kendi içinde hazır getirir."
+    "ornek": "Ödev 2'de hiçbir framework kullanmadan düz HTML, CSS ve JavaScript ile çalıştığım için etkinlikleri süzme ve arama kodunu tamamen kendim yazdım. bozok.edu.tr'de Ctrl+U ile sayfa kaynağına baktığımda ise sitenin hazır Bootstrap 3.0.1 ve jQuery 2.1.4 dosyalarını yüklediğini gördüm; okul sitesi bu işleri hazır yapılarla yapıyor."
   },
   {
     "id": 15,
@@ -117,7 +117,7 @@
     "ingilizce": "Component",
     "hafta": 9,
     "tanim": "Bir web sayfasında kullanılan ve tekrar kullanılabilen parçalardır.",
-    "ornek": "Sözlük sayfamda 6 kartın hepsi aynı article class='kart' kalıbıyla yazıldı: başlık, hafta etiketi, tanım ve örnek paragrafı. Bu tekrar kullanılan kalıp, bir bileşenin HTML karşılığı gibi çalışıyor."
+    "ornek": "Sitemde kartlariCiz fonksiyonu her kavram için aynı article kalıbını (başlık, hafta etiketi, tanım ve örnek) üretiyor; sayfadaki 30 kartın hepsi bu tek kalıptan çıkıyor. Bu kalıp, React'te bir kez yazılıp her kavram için tekrar kullanılan bir Kart bileşeninin düz JavaScript karşılığı gibi çalışıyor."
   },
   {
     "id": 16,
@@ -125,7 +125,7 @@
     "ingilizce": "Client-Side Rendering",
     "hafta": 10,
     "tanim": "Sayfanın içeriğinin tarayıcıda JavaScript ile oluşturulmasıdır. Sunucu neredeyse boş bir HTML gönderir.",
-    "ornek": "Vite ile kurulan bir React uygulamasında HTML'de yalnızca <div id='root'></div> bulunur, içeriği JS doldurur."
+    "ornek": "Kendi sitemi Ctrl+U ile açtığımda 39. satırda boş bir <div id=\"kartlar\"></div> var ve hiç article yok; F12 Elements sekmesinde ise bu div'in içinde 30 article görünüyor. Yani kartları sunucu değil, tarayıcıda betik.js kavramlar.json'dan oluşturuyor."
   },
   {
     "id": 17,
@@ -141,7 +141,7 @@
     "ingilizce": "Static Site Generation",
     "hafta": 10,
     "tanim": "Sayfaların yayına alınırken (build sırasında) bir kez üretilip hazır HTML dosyası olarak sunulmasıdır.",
-    "ornek": "Astro ile yazılmış bir blogda 'npm run build' komutu dist/ klasörüne .html dosyaları üretir."
+    "ornek": "Kendi depomun Actions sekmesinde her push'tan sonra 'pages build and deployment' iş akışının çalıştığını gördüm: 20 Aralık'taki çalışmada önce build (17 sn), sonra deploy (10 sn) adımı çalıştı ve 17.4 KB'lık github-pages paketi üretildi. Yani sitem her istekte değil, bu build sırasında bir kez hazırlanıp yayınlanıyor."
   },
   {
     "id": 19,
@@ -149,7 +149,7 @@
     "ingilizce": "Hydration",
     "hafta": 10,
     "tanim": "Sunucudan gelen hazır HTML'e tarayıcıda JavaScript'in bağlanıp sayfayı etkileşimli hale getirmesidir.",
-    "ornek": "React'te hydrateRoot() ile, sunucudan gelen butonun tıklama olayı çalışır hale gelir."
+    "ornek": "bozok.edu.tr'de Ctrl+U ile baktığımda duyuru ve haber başlıklarının HTML'de hazır geldiğini, sayfanın sonunda ise jQuery, owl.carousel ve kayanyazi.js dosyalarının yüklendiğini gördüm. Bu dosyalar hazır gelen HTML'e bağlanıp kayan yazıyı ve slaytları çalıştırıyor; React'teki hydration da sunucudan gelen hazır HTML'e JavaScript'i bu şekilde bağlar."
   },
   {
     "id": 20,
@@ -157,7 +157,7 @@
     "ingilizce": "Meta-framework",
     "hafta": 10,
     "tanim": "Bir framework'ün üzerine kurulan, routing, SSR/SSG ve build gibi özellikleri hazır sunan üst çatıdır.",
-    "ornek": "Next.js'te app/hakkinda/page dosyası oluşturulunca /hakkinda adresi açılır, ayrıca yönlendirme kodu yazmaya gerek kalmaz."
+    "ornek": "Ödev 1'de /hakkimda sayfası için sunucuma case '/hakkimda': satırını elle yazmam gerekti. Next.js gibi bir meta-framework'te ise app/hakkimda/page.js dosyasını oluşturmak /hakkimda adresinin açılması için yeterlidir, ayrıca yönlendirme kodu yazmaya gerek kalmaz."
   },
   {
     "id": 21,
@@ -165,7 +165,7 @@
     "ingilizce": "Backend",
     "hafta": 11,
     "tanim": "Kullanıcının görmediği sunucu tarafıdır. Veritabanı, iş mantığı, kimlik doğrulama ve API işlerini yürütür.",
-    "ornek": "ASP.NET Core ile yazılmış, GET /api/users/5 isteğine JSON döndüren sunucu."
+    "ornek": "Ödev 2'de Node.js ile yazdığım sunucuya tarayıcıdan /api/etkinlikler/3 isteği gönderdiğimde sunucu etkinlikler.json dosyasını okuyup id'si 3 olan etkinliği JSON olarak döndürdü; /api/etkinlikler/999 isteğinde ise 404 ile {\"hata\": \"Etkinlik bulunamadı\"} cevabı geldi."
   },
   {
     "id": 22,
@@ -173,7 +173,7 @@
     "ingilizce": "Routing",
     "hafta": 11,
     "tanim": "Gelen URL ve HTTP metoduna göre hangi kodun çalışacağını belirleyen kuraldır.",
-    "ornek": "Express'te app.get('/users/:id', ...) tanımı, /users/5 adresine gelen isteği karşılar."
+    "ornek": "Ödev 1'deki sunucumda switch (yol) ile yönlendirme yaptım: /hakkimda adresi tanıtım sayfasını, /api/ders adresi {\"kod\": \"BMH231\", \"ad\": \"Web Programlama\", \"gun\": \"Cuma\"} JSON'unu döndürdü; tanımlamadığım bir yola gittiğimde ise 404 ile \"Sayfa bulunamadı\" yazısı geldi."
   },
   {
     "id": 23,
@@ -181,7 +181,7 @@
     "ingilizce": "Middleware",
     "hafta": 11,
     "tanim": "İstek ile cevap arasında sırayla çalışan ve her istekte kontrol veya işlem yapan yazılım katmanıdır.",
-    "ornek": "Express'te app.use(express.json()) gelen JSON verisini okur. Bir auth middleware'i token yoksa isteği 401 ile reddeder."
+    "ornek": "Ödev 2'deki sunucumda her istek, yönlendirmeye ulaşmadan önce sırayla iki kontrolden geçiyordu: önce yöntemi ve yolu terminale yazdırıyordu (ör. GET /api/etkinlikler), sonra yöntem GET değilse isteği 405 ve Allow: GET başlığıyla reddediyordu. Bu iki adım, her isteğe uygulanan ara katmanlar gibi çalışıyordu."
   },
   {
     "id": 24,
@@ -189,7 +189,7 @@
     "ingilizce": "Object-Relational Mapping",
     "hafta": 11,
     "tanim": "Veritabanı tablolarını programdaki sınıflara bağlayarak SQL yazmadan nesnelerle çalışmayı sağlayan araçtır.",
-    "ornek": "Entity Framework Core'da db.Users.Where(u => u.Age > 18).ToList() komutu, yaşı 18'den büyük kullanıcıları getiren bir SQL sorgusuna çevrilir."
+    "ornek": "NDP dersindeki PatiKlinik projemde veritabanı yok; Hayvan nesnelerini JsonKayit sınıfında JsonSerializer.Serialize ile elle JSON dosyasına yazıp Deserialize ile geri okuyorum. Entity Framework Core gibi bir ORM kullansaydım aynı Hayvan sınıfını bir tabloya bağlar ve kayıtları SQL yazmadan, nesnelerle kaydederdim."
   },
   {
     "id": 25,
@@ -197,6 +197,46 @@
     "ingilizce": "Model-View-Controller",
     "hafta": 11,
     "tanim": "Uygulamayı veri (Model), arayüz (View) ve bunları bağlayan istek yöneticisi (Controller) olarak üçe ayıran mimari desendir.",
-    "ornek": "ASP.NET Core MVC'de UsersController, User modelini alıp Views/Users/Index.cshtml sayfasına gönderir."
+    "ornek": "NDP dersindeki PatiKlinik projemi iki parçaya ayırdım: Hayvan ve Muayene gibi veri sınıfları ile KlinikServisi PatiKlinik.Cekirdek'te, HayvanForm ve AnaForm gibi ekranlar PatiKlinik.Arayuz'da duruyor. Formlar veriyi doğrudan değiştirmiyor, KlinikServisi'nin HayvanEkle ve HayvanSil metotlarını çağırıyor; bu ayrım MVC'deki Model (Hayvan), View (formlar) ve Controller (KlinikServisi) rollerine benziyor."
+  },
+  {
+    "id": 26,
+    "terim": "VTYS",
+    "ingilizce": "Database Management System",
+    "hafta": 12,
+    "tanim": "Verileri düzenli bir şekilde saklayan, sorguları çalıştıran, aynı anda gelen istekleri ve kullanıcı yetkilerini yöneten yazılımdır.",
+    "ornek": "Sözlüğümdeki kavramlar tek bir kavramlar.json dosyasında duruyor ve bu dosyayı GitHub'da sadece ben değiştiriyorum. Ziyaretçiler de sitede kavram ekleyebilseydi aynı anda gelen kayıtların birbirini silmemesi için PostgreSQL gibi bir VTYS kullanmam gerekirdi."
+  },
+  {
+    "id": 27,
+    "terim": "SQL",
+    "ingilizce": "Structured Query Language",
+    "hafta": 12,
+    "tanim": "İlişkisel veritabanlarında veriyi okumak, eklemek, güncellemek ve silmek için kullanılan ortak sorgu dilidir.",
+    "ornek": "Sitemde Hafta 7 düğmesine basınca JSON, fetch ve Promise kartları geliyor. Kavramlarım bir tabloda olsaydı aynı 3 kavramı SELECT terim FROM kavramlar WHERE hafta = 7; sorgusuyla veritabanından alırdım."
+  },
+  {
+    "id": 28,
+    "terim": "Birincil anahtar",
+    "ingilizce": "Primary Key",
+    "hafta": 12,
+    "tanim": "Bir tablodaki her satırı tek başına ayırt eden ve iki satırda aynı değeri alamayan sütundur.",
+    "ornek": "kavramlar.json dosyamdaki id alanı birincil anahtar gibi çalışıyor: DNS'in id'si 1, NoSQL'in id'si 30 ve hiçbir kavram aynı id'yi paylaşmıyor."
+  },
+  {
+    "id": 29,
+    "terim": "Yabancı anahtar",
+    "ingilizce": "Foreign Key",
+    "hafta": 12,
+    "tanim": "Bir tablodaki sütunun başka bir tablonun birincil anahtarını göstererek iki tabloyu birbirine bağlamasıdır.",
+    "ornek": "Sözlüğümde hafta numarası her kavramın içinde yazıyor. Ayrı bir haftalar tablosu (no, konu) açsaydım kavramlar tablosundaki hafta sütunu yabancı anahtar olurdu ve hafta değeri 12 olan kavramlar, haftalar tablosunda 'Veritabanları' konusuna bağlanırdı."
+  },
+  {
+    "id": 30,
+    "terim": "NoSQL",
+    "ingilizce": "Not only SQL",
+    "hafta": 12,
+    "tanim": "Verileri tablo yerine belge, anahtar–değer veya çizge gibi farklı biçimlerde saklayan ve genelde sabit bir şema istemeyen veritabanlarının ortak adıdır.",
+    "ornek": "kavramlar.json'daki her kavram nesnesi, MongoDB gibi bir doküman veritabanında tek bir belge olarak saklanabilir. Sadece bir kavrama sonradan etiketler alanı eklesem diğer 29 kavramı değiştirmem gerekmezdi."
   }
 ]
