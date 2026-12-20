@@ -77,3 +77,8 @@ button:hover {
   padding: 8px;
   border-radius: 6px;
 }
+button.secili {
+  background: #14532d;
+  box-shadow: 0 0 0 3px #86efac;
+  font-weight: bold;
+}

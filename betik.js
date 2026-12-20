@@ -1,8 +1,10 @@
 let kavramlar = [];
+let seciliHafta = "tumu";
 
 const bilgi = document.getElementById("bilgi");
 const kartlarKutusu = document.getElementById("kartlar");
 const aramaKutusu = document.getElementById("arama");
+const haftaDugmeleri = document.querySelectorAll(".haftalar button");
 
 function kartlariCiz(liste) {
   kartlarKutusu.textContent = "";
@@ -48,13 +50,26 @@ function listeyiGuncelle() {
   const sonuc = kavramlar.filter(function (kavram) {
     const terim = kavram.terim.toLocaleLowerCase("tr");
     const tanim = kavram.tanim.toLocaleLowerCase("tr");
-    return terim.includes(aranan) || tanim.includes(aranan);
+    const aramaUyuyor = terim.includes(aranan) || tanim.includes(aranan);
+    const haftaUyuyor = seciliHafta === "tumu" || kavram.hafta === Number(seciliHafta);
+    return aramaUyuyor && haftaUyuyor;
   });
 
   kartlariCiz(sonuc);
 }
 
 aramaKutusu.addEventListener("input", listeyiGuncelle);
+
+for (const dugme of haftaDugmeleri) {
+  dugme.addEventListener("click", function () {
+    for (const digerDugme of haftaDugmeleri) {
+      digerDugme.classList.remove("secili");
+    }
+    dugme.classList.add("secili");
+    seciliHafta = dugme.dataset.hafta;
+    listeyiGuncelle();
+  });
+}
 
 async function kavramlariYukle() {
   try {
