@@ -109,7 +109,7 @@
     "ingilizce": "Frontend Framework",
     "hafta": 9,
     "tanim": "Web uygulaması yaparken işimizi kolaylaştıran hazır bir yapıdır.",
-    "ornek": "Ödev 2'de hiçbir framework kullanmadan düz HTML, CSS ve JavaScript ile çalıştığım için etkinlikleri süzme ve arama kodunu tamamen kendim yazdım. bozok.edu.tr'de Ctrl+U ile sayfa kaynağına baktığımda ise sitenin hazır Bootstrap 3.0.1 ve jQuery 2.1.4 dosyalarını yüklediğini gördüm; okul sitesi bu işleri hazır yapılarla yapıyor."
+    "ornek": "Ödev 2'de framework kullanmadığım için tür düğmesine her tıklandığında ve arama kutusuna her yazıldığında listeyiGuncelle() fonksiyonunu kendim çağırıp kartları yeniden çizdirmem gerekti. React, Vue ya da Angular gibi bir framework'te yalnızca seçili türü (durumu) değiştirmem yeterli olurdu; ekranı framework kendisi güncellerdi."
   },
   {
     "id": 15,
@@ -141,7 +141,7 @@
     "ingilizce": "Static Site Generation",
     "hafta": 10,
     "tanim": "Sayfaların yayına alınırken (build sırasında) bir kez üretilip hazır HTML dosyası olarak sunulmasıdır.",
-    "ornek": "Kendi depomun Actions sekmesinde her push'tan sonra 'pages build and deployment' iş akışının çalıştığını gördüm: 20 Aralık'taki çalışmada önce build (17 sn), sonra deploy (10 sn) adımı çalıştı ve 17.4 KB'lık github-pages paketi üretildi. Yani sitem her istekte değil, bu build sırasında bir kez hazırlanıp yayınlanıyor."
+    "ornek": "Kendi depomun Actions sekmesinde her push'tan sonra 'pages build and deployment' iş akışının build ve deploy adımlarıyla çalıştığını gördüm. Ödev 4'te kartlar HTML'e yazılı olduğu için sayfam bu yayına alma sırasında bir kez hazırlanıyor ve her istekte aynı hazır dosya olarak gönderiliyordu; bu yüzden Ödev 4 sitemi SSG'ye benzetmiştim."
   },
   {
     "id": 19,
